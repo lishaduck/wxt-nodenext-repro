@@ -1,0 +1,17 @@
+{
+  "name": "wxt-nodenext-repro",
+  "private": "true",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "repro": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.19.1-oidc-test.3",
+  "dependencies": {
+    "typescript": "^5.9.3",
+    "wxt": "^0.20.11"
+  }
+}
